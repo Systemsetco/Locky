@@ -1,0 +1,36 @@
+com.systemset.applocker.app-coordinatorlayout-1.1.0-0 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\0797c0344960805f06786710fdcd8ec5\transformed\coordinatorlayout-1.1.0\res
+com.systemset.applocker.app-lifecycle-viewmodel-2.7.0-1 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\184f5ade13fb4f1a2b87ecbbcb53dec8\transformed\lifecycle-viewmodel-2.7.0\res
+com.systemset.applocker.app-jetified-profileinstaller-1.3.0-2 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\20d670c5fa76f1b73017cac14ccc8fd8\transformed\jetified-profileinstaller-1.3.0\res
+com.systemset.applocker.app-jetified-activity-1.8.0-3 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\2701ee8c5f8d1671c71dc3977ccfd189\transformed\jetified-activity-1.8.0\res
+com.systemset.applocker.app-jetified-lifecycle-livedata-ktx-2.7.0-4 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\278699295edff657aef7fa57f6b52185\transformed\jetified-lifecycle-livedata-ktx-2.7.0\res
+com.systemset.applocker.app-core-1.12.0-5 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\2d47cb4274827ed9cadc4e9391fd4b22\transformed\core-1.12.0\res
+com.systemset.applocker.app-jetified-emoji2-1.2.0-6 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\341135ae6a8439c49cc899678ab89932\transformed\jetified-emoji2-1.2.0\res
+com.systemset.applocker.app-jetified-emoji2-views-helper-1.2.0-7 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\3542e111717cfd6bc52feaf5430af417\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.systemset.applocker.app-jetified-appcompat-resources-1.6.1-8 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\39ec203e71c371337ad165f32ea96279\transformed\jetified-appcompat-resources-1.6.1\res
+com.systemset.applocker.app-lifecycle-runtime-2.7.0-9 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\3cfbbfb45c06b97ac2aea88c333900ce\transformed\lifecycle-runtime-2.7.0\res
+com.systemset.applocker.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-10 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\3d8ddd553a8b4577f2b355dcd7cf5fc5\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+com.systemset.applocker.app-constraintlayout-2.1.4-11 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\4ea03cd78d9081318500742b91f13097\transformed\constraintlayout-2.1.4\res
+com.systemset.applocker.app-jetified-startup-runtime-1.1.1-12 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\51a84e0ee5e110734465bf36e4d12634\transformed\jetified-startup-runtime-1.1.1\res
+com.systemset.applocker.app-appcompat-1.6.1-13 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\767c10467726f1be26914967fa3cc5b5\transformed\appcompat-1.6.1\res
+com.systemset.applocker.app-jetified-core-ktx-1.12.0-14 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\7e6938a0604161351fa224ea8e2093eb\transformed\jetified-core-ktx-1.12.0\res
+com.systemset.applocker.app-jetified-lifecycle-livedata-core-ktx-2.7.0-15 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\871354cb5adda74dc13279d44f41744e\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\res
+com.systemset.applocker.app-drawerlayout-1.1.1-16 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\90ae3f6c654b9dfe0952e17dfddf5201\transformed\drawerlayout-1.1.1\res
+com.systemset.applocker.app-cardview-1.0.0-17 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\9d51452b00a745630eaed0ccfd238e3d\transformed\cardview-1.0.0\res
+com.systemset.applocker.app-recyclerview-1.1.0-18 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\9ef02ea65e7ddc33d82926869c17c912\transformed\recyclerview-1.1.0\res
+com.systemset.applocker.app-core-runtime-2.2.0-19 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\a3457039d8795e2d6dc67080ee2eb3c9\transformed\core-runtime-2.2.0\res
+com.systemset.applocker.app-fragment-1.3.6-20 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\ac95da8af6fd3cec690d6e65a9180882\transformed\fragment-1.3.6\res
+com.systemset.applocker.app-jetified-viewpager2-1.0.0-21 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\ae76eaabf43ac52a1ab5ee385cf7000b\transformed\jetified-viewpager2-1.0.0\res
+com.systemset.applocker.app-transition-1.2.0-22 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\bf783b12eb6e80f0c96f2210a4ad780c\transformed\transition-1.2.0\res
+com.systemset.applocker.app-material-1.11.0-23 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\c2b43754eb39dca4002d429a0fd32bdf\transformed\material-1.11.0\res
+com.systemset.applocker.app-jetified-annotation-experimental-1.3.0-24 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\cbd7c584e83ab52d4c73252c449b1f24\transformed\jetified-annotation-experimental-1.3.0\res
+com.systemset.applocker.app-jetified-savedstate-1.2.1-25 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\d116c72a1678aa05da93ee3641d7ffd9\transformed\jetified-savedstate-1.2.1\res
+com.systemset.applocker.app-lifecycle-livedata-core-2.7.0-26 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\e57b2e8d51d79d1193dba1787efd09ed\transformed\lifecycle-livedata-core-2.7.0\res
+com.systemset.applocker.app-jetified-lifecycle-viewmodel-ktx-2.7.0-27 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\ea49f7a926635467ebcd6713b909b5bd\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\res
+com.systemset.applocker.app-lifecycle-livedata-2.7.0-28 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\ebbfed4ab5a5a88ea07db8a8b6b94710\transformed\lifecycle-livedata-2.7.0\res
+com.systemset.applocker.app-jetified-lifecycle-process-2.7.0-29 C:\Users\Abdul Wahab\.gradle\caches\transforms-3\fc27451996064b7f3f9ff456b2890dca\transformed\jetified-lifecycle-process-2.7.0\res
+com.systemset.applocker.app-resValues-30 G:\AppLocker\app\build\generated\res\resValues\release
+com.systemset.applocker.app-packageReleaseResources-31 G:\AppLocker\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.systemset.applocker.app-packageReleaseResources-32 G:\AppLocker\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.systemset.applocker.app-merged_res-33 G:\AppLocker\app\build\intermediates\merged_res\release
+com.systemset.applocker.app-main-34 G:\AppLocker\app\src\main\res
+com.systemset.applocker.app-release-35 G:\AppLocker\app\src\release\res

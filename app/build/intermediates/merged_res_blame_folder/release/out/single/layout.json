@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-mergeReleaseResources-33:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-mergeReleaseResources-33:\\layout\\item_locked_app.xml",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\layout\\item_locked_app.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-mergeReleaseResources-33:\\layout\\activity_pin_setup.xml",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\layout\\activity_pin_setup.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-mergeReleaseResources-33:\\layout\\item_app.xml",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\layout\\item_app.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-mergeReleaseResources-33:\\layout\\activity_lock.xml",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\layout\\activity_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-mergeReleaseResources-33:\\layout\\activity_security_setup.xml",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\layout\\activity_security_setup.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-mergeReleaseResources-33:\\layout\\activity_reset_pin.xml",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\layout\\activity_reset_pin.xml"
+    },
+    {
+        "merged": "com.systemset.applocker.app-mergeReleaseResources-33:/layout/activity_lock.xml",
+        "source": "com.systemset.applocker.app-main-35:/layout/activity_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-mergeReleaseResources-33:\\layout\\activity_app_selection.xml",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\layout\\activity_app_selection.xml"
+    },
+    {
+        "merged": "com.systemset.applocker.app-mergeReleaseResources-33:/layout/activity_reset_pin.xml",
+        "source": "com.systemset.applocker.app-main-35:/layout/activity_reset_pin.xml"
+    }
+]

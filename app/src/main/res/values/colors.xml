@@ -1,0 +1,13 @@
+<resources>
+    <color name="primary">#4CAF50</color>
+    <color name="primary_variant">#388E3C</color>
+    <color name="secondary">#CDDC39</color>
+    <color name="secondary_variant">#AFB42B</color>
+    <color name="accent">#8BC34A</color>
+    <color name="black">#1A1A1B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="grey_dark">#2C2C2E</color>
+    <color name="grey_light">#F5F5F7</color>
+    <color name="glass_white">#BCFFFFFF</color>
+    <color name="glass_black">#80000000</color>
+</resources>

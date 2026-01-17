@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\drawable_ic_loky_logo.png.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\drawable\\ic_loky_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\layout_activity_pin_setup.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\layout\\activity_pin_setup.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\xml_accessibility_service_config.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\xml\\accessibility_service_config.xml"
+    },
+    {
+        "merged": "com.systemset.applocker.app-merged_res-34:/layout_activity_reset_pin.xml.flat",
+        "source": "com.systemset.applocker.app-main-35:/layout/activity_reset_pin.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\mipmap_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\mipmap\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\layout_activity_security_setup.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\layout\\activity_security_setup.xml"
+    },
+    {
+        "merged": "com.systemset.applocker.app-merged_res-34:/layout_activity_lock.xml.flat",
+        "source": "com.systemset.applocker.app-main-35:/layout/activity_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\drawable_bg_loky_gradient.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\drawable\\bg_loky_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\layout_activity_app_selection.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\layout\\activity_app_selection.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\layout_activity_lock.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\layout\\activity_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.systemset.applocker.app-merged_res-34:/drawable_bg_lock_header.xml.flat",
+        "source": "com.systemset.applocker.app-main-35:/drawable/bg_lock_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\layout_item_app.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\layout\\item_app.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\layout_activity_reset_pin.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\layout\\activity_reset_pin.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\mipmap_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\mipmap\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-merged_res-34:\\layout_item_locked_app.xml.flat",
+        "source": "C:\\Users\\Abdul Wahab\\.gradle\\daemon\\8.3\\com.systemset.applocker.app-main-35:\\layout\\item_locked_app.xml"
+    }
+]

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Loky</string>
+    <string name="accessibility_service_description">Used to detect when a locked app is opened to show the PIN overlay.</string>
+</resources>
